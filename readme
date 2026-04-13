@@ -1,0 +1,51 @@
+# Análisis de demanda de servicios de taxis
+
+## Descripción del proyecto
+Este proyecto tiene como objetivo analizar datos de servicios de taxis para identificar patrones en la demanda, tiempos de viaje y comportamiento de los usuarios.
+
+A través del análisis de datos, se busca obtener información relevante que permita entender cómo varía la demanda según distintos factores y cómo estos insights pueden contribuir a mejorar la eficiencia del servicio.
+
+---
+
+## Objetivos
+- Analizar la demanda de servicios de taxi  
+- Identificar patrones en horarios y zonas de mayor actividad  
+- Evaluar tiempos de viaje y comportamiento de los usuarios  
+- Generar conclusiones basadas en datos para apoyar la toma de decisiones  
+
+---
+
+## Herramientas utilizadas
+- Python  
+- SQL  
+- Jupyter Notebook  
+- Pandas  
+- Visualización de datos (Matplotlib / Seaborn)  
+
+---
+
+## Proceso de análisis
+1. Limpieza y preparación de datos  
+2. Análisis exploratorio de datos (EDA)  
+3. Identificación de patrones y tendencias  
+4. Visualización de resultados  
+5. Interpretación de hallazgos  
+
+---
+
+## Resultados principales
+- Identificación de patrones de demanda en distintos horarios  
+- Detección de zonas con mayor actividad de servicios  
+- Análisis del comportamiento de los usuarios  
+- Generación de conclusiones para optimizar el servicio  
+
+---
+
+## Conclusiones
+El análisis permitió entender cómo se comporta la demanda de taxis y qué factores influyen en ella, proporcionando información útil para mejorar la eficiencia operativa y la toma de decisiones.
+
+---
+
+## Autor
+Griselda Aleman  
+https://github.com/griseldaaleman
